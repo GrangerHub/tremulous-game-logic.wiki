@@ -4,10 +4,6 @@
 
 <script type="text/javascript" src="/static/js/analytics.js" ></script>
 <link type="text/css" rel="stylesheet" href="/static/css/banner-styles.css"/>
-
-
-
-
 		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 		<meta name="keywords" content="Guide (decl),Doom 3,GUIDE (file format),Guides (folder),Heightmap (Image program function),MTR (file format),Material (decl),Quake 4,Textures (folder),Texturing,Visportal" />
 <link rel="shortcut icon" href="/web/20110321120744im_/http://www.modwiki.net/favicon.ico" />
